@@ -1,4 +1,4 @@
-# subperiormeowtations is a superior recon tool 🐱✨
+# subperiormeowtations 🐱✨
 
 > A **superior recon tool** for structural subdomain permutation.
 
