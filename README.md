@@ -1,4 +1,6 @@
-# subperiormeowtations 🐱✨
+# subperiormeowtations is a superior recon tool 🐱✨
+
+> A **superior recon tool** for structural subdomain permutation.
 
 Structural **subdomain permutation** that learns a target's naming patterns and generates new, ranked candidate subdomains — the most probable first.
 
